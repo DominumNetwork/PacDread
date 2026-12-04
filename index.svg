@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xhtml="http://www.w3.org/1999/xhtml" width="100%" height="100%" viewBox="0 0 100 100" preserveAspectRatio="none">
   <foreignObject x="0" y="0" width="100%" height="100%">
-    <xhtml:div xmlns="http://www.w3.org/1999/xhtml" style="width:100vw;height:100vh;margin:0;overflow:hidden">
+    <xhtml:div xmlns="http://www.w3.org/1999/xhtml" style="width:100%;height:100%;margin:0;overflow:hidden">
       <xhtml:style><![CDATA[
 :root{color-scheme:dark;--fg:#e8e2c8;--ac:#ffd400;--rd:#e01b1b;--gn:#3dff8a}
-html,body{margin:0;height:100%;background:#000;overflow:hidden;font-family:Georgia,"Times New Roman",serif;color:var(--fg)}
+html,body{margin:0;width:100%;height:100%;background:#000;overflow:hidden;font-family:Georgia,"Times New Roman",serif;color:var(--fg)}
 canvas,svg{display:block}
 #vig{position:fixed;inset:0;pointer-events:none;background:radial-gradient(transparent 38%,rgba(130,0,0,.75));opacity:0}
 #hud{position:fixed;inset:0;pointer-events:none;padding:calc(14px + env(safe-area-inset-top,0px)) 16px 16px;box-sizing:border-box}
@@ -99,13 +99,13 @@ const renderer=new THREE.SVGRenderer();
 renderer.setQuality('high');
 renderer.setSize(innerWidth,innerHeight);
 renderer.domElement.setAttribute('preserveAspectRatio','xMidYMid meet');
-renderer.domElement.style.cssText='position:fixed;inset:0;width:100vw;height:100vh;display:block;z-index:0;pointer-events:none';
+renderer.domElement.style.cssText='position:fixed;inset:0;width:100%;height:100%;display:block;z-index:0;pointer-events:none';
 document.body.insertBefore(renderer.domElement,document.body.firstChild);
 const vmRenderer=new THREE.SVGRenderer();
 vmRenderer.setQuality('high');
 vmRenderer.setSize(innerWidth,innerHeight);
 vmRenderer.domElement.setAttribute('preserveAspectRatio','xMidYMid meet');
-vmRenderer.domElement.style.cssText='position:fixed;inset:0;width:100vw;height:100vh;display:block;z-index:1;pointer-events:none';
+vmRenderer.domElement.style.cssText='position:fixed;inset:0;width:100%;height:100%;display:block;z-index:1;pointer-events:none';
 const amb=new THREE.AmbientLight(0x1c1c33,.35),redL=new THREE.AmbientLight(0xff0000,0);scene.add(amb,redL);
 const fl=new THREE.SpotLight(0xfff0cc,2,48,.46,.55,1.4);fl.position.set(0,0,0);fl.target.position.set(0,0,-1);cam.add(fl,fl.target);
 
